@@ -7,9 +7,11 @@ que hasta la 1.0.0 una menor puede traer cambios incompatibles.
 La versión vive en `src/retroperfect/__init__.py`, que es de donde la leen
 `pyproject.toml` y el workflow de release.
 
-## [Sin publicar]
+## [0.6.0] — 2026-12-05
 
-Auditoría completa del proyecto y corrección de sus hallazgos.
+Auditoría completa del proyecto y corrección de sus hallazgos. Es la primera
+release etiquetada desde la 0.4.0, así que publica también lo que se versionó
+como 0.5.0 y 0.6.0 sin llegar a etiquetarse (ver más abajo).
 
 ### Corregido
 
@@ -105,15 +107,15 @@ Auditoría completa del proyecto y corrección de sus hallazgos.
 - Los nombres de archivo que vienen de una fuente remota se reducen a su nombre
   base, y los DAT con entidades XML propias se rechazan.
 
-## [0.6.0] y [0.5.0] — versionadas pero sin publicar
+## Lo que traían 0.5.0 y 0.6.0, versionadas sin etiquetar
 
-El número se subió en el código y nunca se etiquetó, así que no hay release ni
-paquete de estas dos. Lo que traen: exportación a frontends (`.lpl` de RetroArch
-y `gamelist.xml`), carátulas de Libretro, `fixdat`, playlists `.m3u` y enlaces
-duros al aplicar, el tratamiento del juego como unidad (los discos y los
-archivos de un mismo juego dejan de competir en el 1G1R), soporte de CHD de CD
-verificado por pistas, y la preparación de la publicación en PyPI con Trusted
-Publishing.
+El número se subió en el código y nunca se etiquetó, así que no hubo release ni
+paquete de estas dos: su contenido se publica en la 0.6.0 de arriba. Lo que
+traen: exportación a frontends (`.lpl` de RetroArch y `gamelist.xml`), carátulas
+de Libretro, `fixdat`, playlists `.m3u` y enlaces duros al aplicar, el
+tratamiento del juego como unidad (los discos y los archivos de un mismo juego
+dejan de competir en el 1G1R), soporte de CHD de CD verificado por pistas, y la
+preparación de la publicación en PyPI con Trusted Publishing.
 
 ## [0.4.0] — 2026-08-14
 
